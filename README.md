@@ -5,7 +5,11 @@ No source code is published in this repository.
 # Showcase
 ![demo](assets/demo.gif)
 
-Video showcase: [showcase.mp4](assets/showcase.mp4)
+Video showcase: 
+
+https://github.com/user-attachments/assets/39b9471a-93ee-496a-b1fc-d80e2a8d91fa
+
+
 
 *(The video above shows the browser-based flow. The current version runs completely over HTTP requests without a browser.)*
 
