@@ -2,8 +2,6 @@ Automated Proton Mail account generator, built fully HTTP-based with no browser 
 
 No source code is published in this repository.
 
-# Showcase
-![demo](assets/demo.gif)
 
 Video showcase: 
 
